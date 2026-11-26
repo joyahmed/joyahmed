@@ -29,9 +29,9 @@ I build systems - web, mobile, desktop and backend - from Bangladesh.
 Every project on your machine (Windows, WSL, macOS), your GitHub repos and your servers in one launcher. One key to open an editor, terminal or dev script.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/joyahmed/zetta-com"><img src="assets/zetta-com-trio.png" alt="Zetta Com" width="100%"></a>
-<br><b><a href="https://github.com/joyahmed/zetta-com">Zetta Com</a></b><br>
-A LAN intercom. Hold a key and the people you pick hear you. No internet, no accounts, no server, 2.5 MB.
+<a href="https://github.com/joyahmed/velkrys"><img src="https://raw.githubusercontent.com/joyahmed/velkrys/HEAD/docs/media/screens/big-folder.png" alt="Velkrys" width="100%"></a>
+<br><b><a href="https://github.com/joyahmed/velkrys">Velkrys</a></b><br>
+A fast, free file explorer for Windows, macOS and Linux. Opens a 100k-file folder instantly.
 </td>
 </tr>
 <tr>
@@ -41,9 +41,9 @@ A LAN intercom. Hold a key and the people you pick hear you. No internet, no acc
 A focus timer you drive from the terminal. Nothing leaves your machine. 5 MB.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/joyahmed/desk-monitor"><img src="https://raw.githubusercontent.com/joyahmed/desk-monitor/HEAD/docs/screenshots/monitors-dark.png" alt="Desk Monitor" width="100%"></a>
-<br><b><a href="https://github.com/joyahmed/desk-monitor">Desk Monitor</a></b><br>
-Tray app that keeps one keyboard and mouse working across Windows, Linux and macOS (Deskflow).
+<a href="https://github.com/joyahmed/zetta-com"><img src="assets/zetta-com-trio.png" alt="Zetta Com" width="100%"></a>
+<br><b><a href="https://github.com/joyahmed/zetta-com">Zetta Com</a></b><br>
+A LAN intercom. Hold a key and the people you pick hear you. No internet, no accounts, no server, 2.5 MB.
 </td>
 </tr>
 <tr>
